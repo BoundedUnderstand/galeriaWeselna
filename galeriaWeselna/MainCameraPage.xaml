@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="galeriaWeselna.MainCameraPage"
+             Title="Rób zdjęcia weselne!">
+    <VerticalStackLayout 
+        Spacing="30" 
+        Padding="30" 
+        VerticalOptions="CenterAndExpand" 
+        HorizontalOptions="CenterAndExpand">
+
+        <Label x:Name="WelcomeLabel" 
+               Text="Witaj, Gościu!" 
+               FontSize="Title" 
+               HorizontalOptions="Center" />
+
+        <Label Text="Kliknij poniższy przycisk, aby uwiecznić momenty." 
+               HorizontalOptions="Center" />
+
+        <Button x:Name="CaptureButton"
+                Text="Zrób Zdjęcie!"
+                Clicked="CaptureButton_Clicked"
+                FontSize="Large"
+                HeightRequest="100"
+                WidthRequest="250"
+                CornerRadius="50"
+                BackgroundColor="#6200EE"
+                TextColor="White" />
+
+        <ActivityIndicator x:Name="LoadingIndicator" 
+                           IsRunning="False" 
+                           IsVisible="False" 
+                           Color="#6200EE" />
+
+        <Label x:Name="StatusLabel"
+               Text="Gotowy do działania."
+               HorizontalOptions="Center"
+               TextColor="#333" />
+
+    </VerticalStackLayout>
+</ContentPage>
